@@ -22,3 +22,9 @@ Hier gehen alle Ideen rein, die eine erweiterte Funktionalität und Komfort biet
 * Speichern der Daten in RTC Speicher (https://youtu.be/r-hEOL007nw) und nur selten senden
 * Stromversorgung ausschalten und mittels Low-Power-Timer einschalten (https://youtu.be/TSbEN4bdt7I, https://youtu.be/TSbEN4bdt7I and https://www.kevindarrah.com/wiki/index.php?title=File:TrigBoardV7.pdf)
 
+## Software Update OTA
+* Möglichkeit, die Software der einzelnen Logger OTA upzudaten
+
+
+
+

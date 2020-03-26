@@ -1,6 +1,7 @@
 # Leiterplatte Version 1.2
 
 * TP4506 (LiPo Lade- und Entladeschutzmodul) ist jetzt auf der Platine untergebracht
+* Damit entfällt auch die DC Buchse, da der Akku dann per Micro-USB geladen wird
 * Andere Batteriehalterung, um die Größe der Leiterplatte zu minimieren/optimieren, ist per AliAexpress unterwegs
 
 # Leiterplatte Version 1.1

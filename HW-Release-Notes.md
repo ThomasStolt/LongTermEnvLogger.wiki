@@ -6,12 +6,14 @@
 
 ![LTL Rev 1.2](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/LTL%20Revision%201.2.jpg)
 
+Diese Leiterplatte habe ich jetzt noch nicht bestellt, sicher findet sich noch irgendwas, was ich vergessen habe oder verbessern kann. Stand: 26.3.2020.
+
 # Leiterplatte Version 1.1
 * Fehler der Version 1.0 beseitigt
 * Beschriftungsfeld etwas größer
 
 # Leiterplatte Version 1.0
-Hier sind mir leider einige Fehler unterlaufen. Die erste Version hat immer Fehler:
+Hier sind mir leider einige Fehler unterlaufen. Das ist bei der ersten Version _IMMER_ so:
 * Der Footprint der Taster war falsch nummeriert. Er hatte 4 Pins, von denen zwei die Nummer 1 und zwei die Nummer 2 hatten. Da im Schaltplan Pin 1 und 2 verbunden sind, waren alle 4 Pins verbunden. Kann man zur Not reparieren.
 * Der ESP8266 hatte den Enable Pin nicht auf High gesetzt - hat mich 2 Stunden gekostet, das rauszufinden. :/
 * RxD und TxD Beschriftung waren vertauscht

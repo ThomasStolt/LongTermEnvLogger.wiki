@@ -16,7 +16,7 @@ Alles, was ein "nice to have" ist, wird in spätere Phasen geschoben. Somit kann
 * Die restliche Zeit befindet sich der Mikrocontroller im Tiefschlafmodus, um Energie zu sparen.
 * Es gibt einen Tiefentladeschutz auf dem Board, um die Akkus (LiPo) for Schäden zu bewahren.
 * Es wird auf fertige Software gesetzt (iobroker oder NodeRED, MariaDB und Grafana)
-* Zu entscheiden wäre, ob es sinnvoll ist die Batterie-Spannungs-überwachung auch in diese Phase zu nehmen. Ansonsten stirbt das Gerät irgendwann, ohne, dass es eine Vorwarnung gibt.
+* Zu entscheiden wäre, ob es sinnvoll ist die Batterie-Spannungs-Überwachung auch in diese Phase zu nehmen. Ansonsten stirbt das Gerät irgendwann, ohne, dass es eine Vorwarnung gibt.
 
 ## Definition Phase I+
 Hier gehen alle Ideen rein, die eine erweiterte Funktionalität und Komfort bieten.

@@ -11,6 +11,7 @@ Diese Leiterplatte habe ich jetzt noch nicht bestellt, sicher findet sich noch i
 # Leiterplatte Version 1.1
 * Fehler der Version 1.0 beseitigt
 * Beschriftungsfeld etwas größer
+* Diese Version sollte so ohne Änderungen funktionieren. Bestellt sind 3 Stück (bei Aisler), noch nicht gefertigt.
 
 # Leiterplatte Version 1.0
 Hier sind mir leider einige Fehler unterlaufen. Das ist bei der ersten Version _immer_ so:

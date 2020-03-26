@@ -1,0 +1,17 @@
+# Leiterplatte Version 1.2
+
+* TP4506 (LiPo Lade- und Entladeschutzmodul) ist jetzt auf der Platine untergebracht
+* Anderer Batteriehalterung, um die Größe der Leiterplatte zu minimieren/optimieren
+
+# Leiterplatte Version 1.1
+* Fehler der Version 1.0 beseitigt
+* Beschriftungsfeld etwas größer
+
+# Leiterplatte Version 1.0
+Hier sind mir leider einige Fehler unterlaufen. Die erste Version hat immer Fehler:
+* Der Footprint der Taster war falsch nummeriert. Er hatte 4 Pins, von denen zwei die Nummer 1 und zweit die Nummer 2 hatten. Da im Schaltplan Pin 1 und 2 verbunden sind, waren alle 4 Pins verbunden. Kann man reparieren.
+* Der ESP8266 hatte den Enable Pin nicht auf High gesetzt - hat mich ne Stunde gekostet, das rauszufinden. :/
+* RxD und TxD Beschriftung waren vertauscht
+
+# Logger Version 0.1
+Dies war der Prototyp

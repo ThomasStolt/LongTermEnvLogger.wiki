@@ -1,8 +1,10 @@
 # Leiterplatte Version 1.2
 
-* TP4506 (LiPo Lade- und Entladeschutzmodul) ist jetzt auf der Platine untergebracht
-* Damit entfällt auch die DC Buchse, da der Akku dann per Micro-USB geladen wird
-* Andere Batteriehalterung, um die Größe der Leiterplatte zu minimieren/optimieren, ist per AliAexpress unterwegs
+* Ein TP4506 (LiPo Lade- und Entladeschutzmodul) ist jetzt auf der Platine untergebracht. Damit habe ich im NOKO Projekt gute Erfahrungen gemacht.
+* Damit entfällt auch die DC Buchse, da der Akku dann per Micro-USB geladen werden kann.
+* Andere Batteriehalterung, um die Größe der Leiterplatte zu minimieren/optimieren, ist per AliAexpress unterwegs. Entsprechenden Footprint erstellt.
+
+![LTL Rev 1.2](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/LTL%20Revision%201.2.jpg)
 
 # Leiterplatte Version 1.1
 * Fehler der Version 1.0 beseitigt

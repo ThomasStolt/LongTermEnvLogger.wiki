@@ -12,17 +12,21 @@ Die Phase I beschreibt das Minimum, was eine solche Lösung bieten soll um sie m
 Alles, was ein "nice to have" ist, wird in spätere Phasen geschoben. Somit kann die Phase X dann später auch in mehrere Phasen aufgeteilt werden.
 
 ## Definition Phase I
-* Es wird nur die Temperatur gemessen und alle 5 Minuten an einen zentralen Server geschickt.
-* Es wird auf fertige Software gesetzt (iobroker oder NodeRED, MariaDB und Grafana
-* Zu entscheiden wäre, ob es sinnvoll ist die Batterieübewachung auch in diese Phase zu nehmen. Ansonsten stirbt das Gerät irgendwann, ohne, dass es eine Vorwarnung gibt.
+* Es wird die Temperatur gemessen und alle 5 Minuten an einen zentralen Server geschickt.
+* Die restliche Zeit befindet sich der Mikrocontroller im Tiefschlafmodus, um Energie zu sparen.
+* Es gibt einen Tiefentladeschutz auf dem Board, um die Akkus (LiPo) for Schäden zu bewahren.
+* Es wird auf fertige Software gesetzt (iobroker oder NodeRED, MariaDB und Grafana)
+* Zu entscheiden wäre, ob es sinnvoll ist die Batterie-Spannungs-überwachung auch in diese Phase zu nehmen. Ansonsten stirbt das Gerät irgendwann, ohne, dass es eine Vorwarnung gibt.
 
-## Definition Phase X
+## Definition Phase I+
 Hier gehen alle Ideen rein, die eine erweiterte Funktionalität und Komfort bieten.
 ### Verlängerung der Batterielaufzeit
 * Speichern der Daten in RTC Speicher (https://youtu.be/r-hEOL007nw) und nur selten senden
 * Stromversorgung ausschalten und mittels Low-Power-Timer einschalten (https://youtu.be/TSbEN4bdt7I, https://youtu.be/TSbEN4bdt7I and https://www.kevindarrah.com/wiki/index.php?title=File:TrigBoardV7.pdf)
 
-## Software Update OTA
+## Software
+* Management Software, die einen Überblick über die LTLs gibt
+** Lfd.Nr | RaumNr. | Letzter Kontakt | Letzte Temperatur | Letzter Akkustand* | SW Version
 * Möglichkeit, die Software der einzelnen Logger OTA upzudaten
 
 

@@ -15,3 +15,5 @@ Hier sind mir leider einige Fehler unterlaufen. Die erste Version hat immer Fehl
 
 # Logger Version 0.1
 Dies war der Prototyp
+
+![](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/LTL%20Revision%200.1.jpg)

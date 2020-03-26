@@ -1,7 +1,7 @@
 # Leiterplatte Version 1.2
 
 * TP4506 (LiPo Lade- und Entladeschutzmodul) ist jetzt auf der Platine untergebracht
-* Anderer Batteriehalterung, um die Größe der Leiterplatte zu minimieren/optimieren
+* Andere Batteriehalterung, um die Größe der Leiterplatte zu minimieren/optimieren, ist per AliAexpress unterwegs
 
 # Leiterplatte Version 1.1
 * Fehler der Version 1.0 beseitigt

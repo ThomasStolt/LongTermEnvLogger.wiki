@@ -12,6 +12,10 @@ Diese Leiterplatte habe ich jetzt noch nicht bestellt, sicher findet sich noch i
 * Fehler der Version 1.0 beseitigt
 * Beschriftungsfeld etwas größer
 * Diese Version sollte so ohne Änderungen funktionieren. Bestellt sind 3 Stück (bei Aisler), noch nicht gefertigt.
+Update 30.03.2020
+* Aisler hat mir die Leiterplatten geschickt, so sehen sie aus:
+![LTL Rev 1.0](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/LTL%20Revision%201.1.jpg)
+Eine hiervon werde ich wohl aufbauen, aber mehr nicht um Bauteile zu sparen. Es wird eh bald die nächste Revision 2.0 mit Batterie-Tiefentlade-Schutz geben.
 
 # Leiterplatte Version 1.0
 Hier sind mir leider einige Fehler unterlaufen. Das ist bei der ersten Version _immer_ so:

@@ -1,6 +1,18 @@
+# Die ersten Prototypen laufen auf Langzeittest seit 3 Wochen
+
+Die ersten Prototypen in der HW Version 2.3 laufen seit 3 Wochen. Durch einige Optimierungen habe ich es geschafft, dass der gesamte Prozess "Aufwachen - Daten Senden - Schlafen legen" in 2,5 Sekunden geschafft ist. Das setzt allerdings voraus, dass das WLAN, in welches sich verbunden werden soll, auf einem festen Kanal gestellt ist. Ansonsten dauert das aushandeln zu lange (dann sind es ungefähr 5 Sekunden).
+Die Laufzeit der Sensoren hängt stark von dem Intervall ab, dem die Daten gesendet werden. Momentan laufen hier 3 Sensore: 210 mit 50 Sekunden Intervall, 209 mit einem Intervall von 2 Minuten 35 Sekunden und 208 mit einem Intervall von 6 Minuten 14 Sekunden. (Das hing grad mal davon ab, welche Widerstände ich zu dem Zeitpunkt zur Verfügung hatte.) Ein Pollingintervall von 5 Minuten erfordert einen Widerstand von 42,887K - also nehmen wir hier 43K Widerstände. Es ist zwar noch etwas früh für eine genaue Diagnose, aber die vorläufige Projektion sagt folgende Laufzeiten voraus:
+210: 88 Tage
+209: 489 Tage
+208: 239 Tage
+Das 209 jetzt eine so gute Projektion hat, muss am Software-Stand liegen, eventuell auch an dem verwendeten Akku. Das ist nicht ganz klar. Auch ist in dieser Projektion eine Ladeschlussspannung von 2,7V angenommen worden. Es sieht so aus, als ob wir die Ladeschlussspannung eher bei 3,0V liegt, zumindest hat da der Lader den Ladevorgang angehalten. Die Ladekurve zeigt dort auch einen deutlichen Knick.
+
+![Entladeverlauf](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/Entladeverlauf.png)
+
 # Leiterplatte Version 2.4
 
 * Hier kommt noch eine Fuse dazu (oder ein 0 Ohm Widerstand) um die Schaltung abzusichern. Aus eigener Erfahrung. ;)
+* Auch kommt hier noch eine Ladebuchse für den Akku hinzu. In 2.3 war schon ein Connector dafür vorhanden, allerdings wurde nicht beachtet, dass die gängigen Ladebuchsen (5,5mm) die negative Spannung trennen und nicht die positive. Dies wurde hier behoben.
 
 # Leiterplatte Version 2.3
 
@@ -12,6 +24,7 @@ Es gab eine Major Version Upgrade (von 1 zu 2). Der Grund ist die grundlegende �
 * Diese Version hat alle GPIOs des ESP8266 auf einem separaten Connector rausgeführt. So kann man zur Not dieses Board als Experimentierboard nutzen, ähnlich wie ein normales NodeMCU
 * Es sind zwei Taster angebracht, Reset und Flash zum Firmware flashen. Um den ESP in den Flash Modus zu bringen, zuerst Reset drücken (und halten), dann Flash drücken (und halten), dann Reset loslassen und dann erst Flash loslassen. Manchmal muss man es öfter probieren, bis er in den Flash Modus geht. Das geht natürlich nur, wenn der Timer grad die Schaltung an macht. Dazu ist ein "Always-On Jumper" angebracht. Diesen mit einem Jumper brücken, dann bleibt die Spannung an.
 * Auch ist hier noch ein 4-Pin-Connector angebracht. An diesen kann man ein BME280 Modul anstecken, falls jemand diesen Sensor benutzen möchte.
+* Es gibt hier auch einen neuen Spannungsteiler zum Messen der Batteriespannung. Dieser besteht aus 2 MOSFETs - alles zum Verringern des Ruhestroms. 
 * Ebenso ist der Anschluss für den UART Adapter geändert, so dass er auf die gängigen Adapter passt. Diese haben 6 Pins: DTR, Rx, Tx, leer, leer, GND.
 
 ![USB UART Adapter](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/USB%20UART%20Adapter.jpeg)

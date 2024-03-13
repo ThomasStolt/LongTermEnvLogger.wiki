@@ -1,3 +1,14 @@
+# Leiterplatte Version 2.4
+
+* Hier kommt noch eine Fuse dazu (oder ein 0 Ohm Widerstand) um die Schaltung abzusichern. Aus eigener Erfahrung. ;)
+
+# Leiterplatte Version 2.3
+
+Viele Versionen später - das Wiki habe ich wohl nicht richtig gepflegt.
+Es gab eine Major Version Upgrade (von 1 zu 2). Der Grund ist die grundlegende Änderung der Schaltung. Sie enthält jetzt einen Timer Chip und einen LDO, die die gesamte Schaltung stromlos schalten. Während dieser Schlafenszeit verbraucht die gesamte Schaltung weniger als 100nA. Alle 5 Minuten wird die Schaltung aufgeweckt, misst die Temperatur und Batteriespannung und dann legt der ESP die Schaltung am Timerchip wieder schlafen.
+
+![LTL Rev 2.3](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/LTL%20Revision%202.3.jpeg)
+
 # Leiterplatte Version 1.2
 
 * Ein TP4506 (LiPo Lade- und Entladeschutzmodul) ist jetzt auf der Platine untergebracht. Damit habe ich im NOKO Projekt gute Erfahrungen gemacht.

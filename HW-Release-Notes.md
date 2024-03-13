@@ -17,6 +17,8 @@ Auch ist in dieser Projektion eine Ladeschlussspannung von 2,7V angenommen worde
 LiIon Akkus zu bestellen ist wirklich ein Pain! Zum einen sollen sie sicher sein, zum anderen sollen sie auch nicht die Welt kosten. Ich hatte zuerst bei Ali welche bestellt (10 Stück). Die Bestellung wurde nach einer Woche ohne Kommentar storniert. Ich habe jetzt noch 3 weitere Bestellungen gemacht, jeweils 10 Stück, wovon eine jetzt angekommen ist.
 Es sind 18650-30Q, mit einer nominalen Kapazität von 3000mAh. Der Charger hat beim Entladen zwischen 2869mAh und 2900mAh gemessen. Das ist soweit durchaus erst einmal in Ordnung.
 
+![INR18650](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/INR18650-30Q.jpeg)
+
 # Der Lader ist angekommen
 06.03.2024
 Nach langer Überlegung habe ich mir einen SKYRC MC3000 zugelegt. Der kostet ca. 120€ hat aber alles, was wir für dieses Projekt brauchen. Er kann zwar über PC (Windows) gesteuert werden, jedoch ist die Windows App absolut unterirdisch.

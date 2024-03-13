@@ -1,17 +1,32 @@
 # Die ersten Prototypen laufen auf Langzeittest seit 3 Wochen
+13.03.2024
 
 Die ersten Prototypen in der HW Version 2.3 laufen seit 3 Wochen. Durch einige Optimierungen habe ich es geschafft, dass der gesamte Prozess "Aufwachen - Daten Senden - Schlafen legen" in 2,5 Sekunden geschafft ist. Das setzt allerdings voraus, dass das WLAN, in welches sich verbunden werden soll, auf einem festen Kanal gestellt ist. Ansonsten dauert das aushandeln zu lange (dann sind es ungefähr 5 Sekunden).
-Die Laufzeit der Sensoren hängt stark von dem Intervall ab, dem die Daten gesendet werden. Momentan laufen hier 3 Sensore: 210 mit 50 Sekunden Intervall, 209 mit einem Intervall von 2 Minuten 35 Sekunden und 208 mit einem Intervall von 6 Minuten 14 Sekunden. (Das hing grad mal davon ab, welche Widerstände ich zu dem Zeitpunkt zur Verfügung hatte.) Ein Pollingintervall von 5 Minuten erfordert einen Widerstand von 42,887K - also nehmen wir hier 43K Widerstände. Es ist zwar noch etwas früh für eine genaue Diagnose, aber die vorläufige Projektion sagt folgende Laufzeiten voraus:
+Die Laufzeit der Sensoren hängt stark von dem Intervall ab, dem die Daten gesendet werden. Momentan laufen hier 3 Sensoren: 210 mit 50 Sekunden Intervall, 209 mit einem Intervall von 2 Minuten 35 Sekunden und 208 mit einem Intervall von 6 Minuten 14 Sekunden. (Das hing grad mal davon ab, welche Widerstände ich zu dem Zeitpunkt zur Verfügung hatte.) Ein Intervall von 5 Minuten erfordert einen Widerstand von 42,887K - also nehmen wir hier 43K Widerstände in der finalen Version.
+Es ist zwar noch etwas früh für eine genaue Diagnose, aber die vorläufige Projektion sagt folgende Laufzeiten voraus:
 210: 88 Tage
 209: 489 Tage
 208: 239 Tage
-Das 209 jetzt eine so gute Projektion hat, muss am Software-Stand liegen, eventuell auch an dem verwendeten Akku. Das ist nicht ganz klar. Auch ist in dieser Projektion eine Ladeschlussspannung von 2,7V angenommen worden. Es sieht so aus, als ob wir die Ladeschlussspannung eher bei 3,0V liegt, zumindest hat da der Lader den Ladevorgang angehalten. Die Ladekurve zeigt dort auch einen deutlichen Knick.
+Das 209 jetzt eine so gute Projektion hat, kann am Software-Stand liegen, eventuell auch an dem verwendeten Akku. Die Akkus sind alt und ich habe sie nicht nach ihrer Kapazität gemessen.
+Auch ist in dieser Projektion eine Ladeschlussspannung von 2,7V angenommen worden. Es sieht so aus, als ob wir die Ladeschlussspannung eher bei 3,0V liegt, zumindest hat da der Lader den Ladevorgang angehalten. Die Ladekurve zeigt dort auch einen deutlichen Knick.
 
 ![Entladeverlauf](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/Entladeverlauf.png)
 
-# Leiterplatte Version 2.4
+# Neue 18650 Akkus sind angekommen
+09.03.2024
+LiIon Akkus zu bestellen ist wirklich ein Pain! Zum einen sollen sie sicher sein, zum anderen sollen sie auch nicht die Welt kosten. Ich hatte zuerst bei Ali welche bestellt (10 Stück). Die Bestellung wurde nach einer Woche ohne Kommentar storniert. Ich habe jetzt noch 3 weitere Bestellungen gemacht, jeweils 10 Stück, wovon eine jetzt angekommen ist.
+Es sind 18650-30Q, mit einer nominalen Kapazität von 3000mAh. Der Charger hat beim Entladen zwischen 2869mAh und 2900mAh gemessen. Das ist soweit durchaus erst einmal in Ordnung.
 
-* Hier kommt noch eine Fuse dazu (oder ein 0 Ohm Widerstand) um die Schaltung abzusichern. Aus eigener Erfahrung. ;)
+# Der Lader ist angekommen
+06.03.2024
+Nach langer Überlegung habe ich mir einen SKYRC MC3000 zugelegt. Der kostet ca. 120€ hat aber alles, was wir für dieses Projekt brauchen. Er kann zwar über PC (Windows) gesteuert werden, jedoch ist die Windows App absolut unterirdisch.
+Die Bluetooth App auf dem Handy ist dagegen genial! Man kann Programme anlegen, was der Charger wie machen soll - wirklich sehr praktisch.
+
+![SKYRC MC3000 Charger](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/SKYRC_MC3000.jpeg)
+
+# Leiterplatte Version 2.4 (noch nicht bestellt)
+
+* Hier kommt noch eine Sicherung dazu (oder ein 0 Ohm Widerstand) um die Schaltung abzusichern. Aus eigener Erfahrung. ;)
 * Auch kommt hier noch eine Ladebuchse für den Akku hinzu. In 2.3 war schon ein Connector dafür vorhanden, allerdings wurde nicht beachtet, dass die gängigen Ladebuchsen (5,5mm) die negative Spannung trennen und nicht die positive. Dies wurde hier behoben.
 
 # Leiterplatte Version 2.3

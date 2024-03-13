@@ -46,6 +46,7 @@ Es gab eine Major Version Upgrade (von 1 zu 2). Der Grund ist die grundlegende �
 * Es gibt hier auch einen neuen Spannungsteiler zum Messen der Batteriespannung. Dieser besteht aus 2 MOSFETs - alles zum Verringern des Ruhestroms. 
 * Ebenso ist der Anschluss für den UART Adapter geändert, so dass er auf die gängigen Adapter passt. Diese haben 6 Pins: DTR, Rx, Tx, leer, leer, GND.
 * Als letztes ist noch ein "Flash Circuit" hinzugekommen. Der ermöglicht das automatische Flashen, genau wie bei NodeMCU - sprich: man braucht nicht mit den Reset und Flash Tastern rumhantieren. Dieser Teil ist optional und muss nicht bestückt werden. Zur Entwicklung war es aber eine gute Idee.
+* Der TP4056 fliegt aus ökonomischen Gründen runter. Bei der großen Anzahl an Sensoren (70) zählt jeder Cent, den wir sparen können.
 
 ![USB UART Adapter](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/USB%20UART%20Adapter.jpeg)
 

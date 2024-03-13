@@ -10,7 +10,7 @@ Es ist zwar noch etwas früh für eine genaue Diagnose, aber die vorläufige Pro
 Das 209 jetzt eine so gute Projektion hat, kann am Software-Stand liegen, eventuell auch an dem verwendeten Akku. Die Akkus sind alt und ich habe sie nicht nach ihrer Kapazität gemessen.
 Auch ist in dieser Projektion eine Ladeschlussspannung von 2,7V angenommen worden. Es sieht so aus, als ob wir die Ladeschlussspannung eher bei 3,0V liegt, zumindest hat da der Lader den Ladevorgang angehalten. Die Ladekurve zeigt dort auch einen deutlichen Knick.
 
-![Entladeverlauf](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/Discharge_INR18650-30Q.png)
+![Discharge_INR18650-30Q.png](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/Discharge_INR18650-30Q.png)
 
 # Neue 18650 Akkus sind angekommen
 09.03.2024

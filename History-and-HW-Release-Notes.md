@@ -14,10 +14,12 @@ Auch ist in dieser Projektion eine Ladeschlussspannung von 2,7V angenommen worde
 
 # Neue 18650 Akkus sind angekommen
 09.03.2024
-LiIon Akkus zu bestellen ist wirklich ein Pain! Zum einen sollen sie sicher sein, zum anderen sollen sie auch nicht die Welt kosten. Ich hatte zuerst bei Ali welche bestellt (10 Stück). Die Bestellung wurde nach einer Woche ohne Kommentar storniert. Ich habe jetzt noch 3 weitere Bestellungen gemacht, jeweils 10 Stück, wovon eine jetzt angekommen ist.
-Es sind 18650-30Q, mit einer nominalen Kapazität von 3000mAh. Der Charger hat beim Entladen zwischen 2869mAh und 2900mAh gemessen. Das ist soweit durchaus erst einmal in Ordnung.
+LiIon Akkus zu bestellen ist wirklich schwierig. Zum Einen sollen sie natürlich sicher sein, zum Anderen sollen sie auch nicht die Welt kosten. Ich hatte zuerst bei Ali welche bestellt (10 Stück). Die Bestellung wurde nach einer Woche ohne Kommentar storniert. Ich habe jetzt noch 3 weitere Bestellungen gemacht, jeweils 10 Stück, wovon eine jetzt angekommen ist.
+Es sind INR18650-30Q, mit einer nominalen Kapazität von 3000mAh. Der Charger hat beim Entladen zwischen 2869mAh und 2900mAh gemessen. Das ist soweit durchaus erst einmal in Ordnung.
+Die 18650 mit der höchsten Kapazität scheinen die 18650-30E zu sein, mit einer angegebenen Kapazität von 3500mAh. Derzeit habe ich noch keinen Lieferanten gefunden, der sie vorrätig hat.
 
 ![INR18650](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/INR18650-30Q.jpeg)
+
 
 # Der Lader ist angekommen
 06.03.2024

@@ -4,10 +4,17 @@
 
 # Leiterplatte Version 2.3
 
+![LTL Rev 2.3](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/LTL%20Revision%202.3.jpeg)
+
 Viele Versionen später - das Wiki habe ich wohl nicht richtig gepflegt.
 Es gab eine Major Version Upgrade (von 1 zu 2). Der Grund ist die grundlegende Änderung der Schaltung. Sie enthält jetzt einen Timer Chip und einen LDO, die die gesamte Schaltung stromlos schalten. Während dieser Schlafenszeit verbraucht die gesamte Schaltung weniger als 100nA. Alle 5 Minuten wird die Schaltung aufgeweckt, misst die Temperatur und Batteriespannung und dann legt der ESP die Schaltung am Timerchip wieder schlafen.
 
-![LTL Rev 2.3](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/LTL%20Revision%202.3.jpeg)
+* Diese Version hat alle GPIOs des ESP8266 auf einem separaten Connector rausgeführt. So kann man zur Not dieses Board als Experimentierboard nutzen, ähnlich wie ein normales NodeMCU
+* Es sind zwei Taster angebracht, Reset und Flash zum Firmware flashen. Um den ESP in den Flash Modus zu bringen, zuerst Reset drücken (und halten), dann Flash drücken (und halten), dann Reset loslassen und dann erst Flash loslassen. Manchmal muss man es öfter probieren, bis er in den Flash Modus geht. Das geht natürlich nur, wenn der Timer grad die Schaltung an macht. Dazu ist ein "Always-On Jumper" angebracht. Diesen mit einem Jumper brücken, dann bleibt die Spannung an.
+* Auch ist hier noch ein 4-Pin-Connector angebracht. An diesen kann man ein BME280 Modul anstecken, falls jemand diesen Sensor benutzen möchte.
+* Ebenso ist der Anschluss für den UART Adapter geändert, so dass er auf die gängigen Adapter passt. Diese haben 6 Pins: DTR, Rx, Tx, leer, leer, GND.
+
+![USB UART Adapter](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/USB%20UART%20Adapter.jpeg)
 
 # Leiterplatte Version 1.2
 

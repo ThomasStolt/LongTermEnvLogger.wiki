@@ -47,11 +47,11 @@ Es gab eine Major Version Upgrade (von 1 zu 2). Der Grund ist die grundlegende �
 
 * Diese Version hat alle GPIOs des ESP8266 auf einem separaten Connector rausgeführt. So kann man zur Not dieses Board als Experimentierboard nutzen, ähnlich wie ein normales NodeMCU
 * Es sind zwei Taster angebracht, Reset und Flash zum Firmware flashen. Um den ESP in den Flash Modus zu bringen, zuerst Reset drücken (und halten), dann Flash drücken (und halten), dann Reset loslassen und dann erst Flash loslassen. Manchmal muss man es öfter probieren, bis er in den Flash Modus geht. Das geht natürlich nur, wenn der Timer grad die Schaltung an macht. Dazu ist ein "Always-On Jumper" angebracht. Diesen mit einem Jumper brücken, dann bleibt die Spannung an.
+* Optional ist noch ein "Flash Circuit" hinzugekommen. Der ermöglicht das automatische Flashen, genau wie bei NodeMCU - sprich: man braucht nicht mit den Reset und Flash Tastern rumhantieren, sondern die IDE macht das automatisch (über DTR). Dieser Teil ist optional und muss nicht bestückt werden. Zur Software-Entwicklung ist es aber eine gute Idee.
 * Auch ist hier noch ein 4-Pin-Connector angebracht. An diesen kann man ein BME280 Modul anstecken, falls jemand diesen Sensor benutzen möchte.
-* Es gibt hier auch einen neuen Spannungsteiler zum Messen der Batteriespannung. Dieser besteht aus 2 MOSFETs - alles zum Verringern des Ruhestroms. 
+* Es gibt hier auch einen neuen Spannungsteiler zum Messen der Batteriespannung. Dieser besteht aus 2 MOSFETs und einigen Widerständen - alles optimiert auf die Verringerung des Ruhestroms. 
+* Der TP4056 fliegt aus ökonomischen Gründen wieder runter. Bei der großen Anzahl an Sensoren (70) zählt jeder Cent, den wir sparen können.
 * Ebenso ist der Anschluss für den UART Adapter geändert, so dass er auf die gängigen Adapter passt. Diese haben 6 Pins: DTR, Rx, Tx, leer, leer, GND.
-* Als letztes ist noch ein "Flash Circuit" hinzugekommen. Der ermöglicht das automatische Flashen, genau wie bei NodeMCU - sprich: man braucht nicht mit den Reset und Flash Tastern rumhantieren. Dieser Teil ist optional und muss nicht bestückt werden. Zur Entwicklung war es aber eine gute Idee.
-* Der TP4056 fliegt aus ökonomischen Gründen runter. Bei der großen Anzahl an Sensoren (70) zählt jeder Cent, den wir sparen können.
 
 ![USB UART Adapter](https://github.com/ThomasStolt/LongTermEnvLogger/blob/master/images/USB%20UART%20Adapter.jpeg)
 

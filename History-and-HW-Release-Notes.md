@@ -7,6 +7,7 @@ Es ist zwar noch etwas früh für eine genaue Diagnose, aber die vorläufige Pro
 - 210: 88 Tage
 - 209: 489 Tage
 - 208: 239 Tage
+
 Das 209 jetzt eine so gute Projektion hat, kann am Software-Stand liegen, eventuell auch an dem verwendeten Akku. Die Akkus sind alt und ich habe sie nicht nach ihrer Kapazität gemessen.
 Auch ist in dieser Projektion eine Ladeschlussspannung von 2,7V angenommen worden. Es sieht so aus, als ob wir die Ladeschlussspannung eher bei 3,0V liegt, zumindest hat da der Lader den Ladevorgang angehalten. Die Ladekurve zeigt dort auch einen deutlichen Knick.
 

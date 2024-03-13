@@ -4,9 +4,9 @@
 Die ersten Prototypen in der HW Version 2.3 laufen seit 3 Wochen. Durch einige Optimierungen habe ich es geschafft, dass der gesamte Prozess "Aufwachen - Daten Senden - Schlafen legen" in 2,5 Sekunden geschafft ist. Das setzt allerdings voraus, dass das WLAN, in welches sich verbunden werden soll, auf einem festen Kanal gestellt ist. Ansonsten dauert das aushandeln zu lange (dann sind es ungefähr 5 Sekunden).
 Die Laufzeit der Sensoren hängt stark von dem Intervall ab, dem die Daten gesendet werden. Momentan laufen hier 3 Sensoren: 210 mit 50 Sekunden Intervall, 209 mit einem Intervall von 2 Minuten 35 Sekunden und 208 mit einem Intervall von 6 Minuten 14 Sekunden. (Das hing grad mal davon ab, welche Widerstände ich zu dem Zeitpunkt zur Verfügung hatte.) Ein Intervall von 5 Minuten erfordert einen Widerstand von 42,887K - also nehmen wir hier 43K Widerstände in der finalen Version.
 Es ist zwar noch etwas früh für eine genaue Diagnose, aber die vorläufige Projektion sagt folgende Laufzeiten voraus:
-210: 88 Tage
-209: 489 Tage
-208: 239 Tage
+- 210: 88 Tage
+- 209: 489 Tage
+- 208: 239 Tage
 Das 209 jetzt eine so gute Projektion hat, kann am Software-Stand liegen, eventuell auch an dem verwendeten Akku. Die Akkus sind alt und ich habe sie nicht nach ihrer Kapazität gemessen.
 Auch ist in dieser Projektion eine Ladeschlussspannung von 2,7V angenommen worden. Es sieht so aus, als ob wir die Ladeschlussspannung eher bei 3,0V liegt, zumindest hat da der Lader den Ladevorgang angehalten. Die Ladekurve zeigt dort auch einen deutlichen Knick.
 

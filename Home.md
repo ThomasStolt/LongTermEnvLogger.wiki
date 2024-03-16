@@ -1,34 +1,30 @@
 # LongTermEnvLogger
 
-## Projektziel
+## Project Goal
 
-Der "LongTermEnvLogger" (Long Term Environment Logger) ist ein kleines IoT ("Internet of Things") Gerät, welches über einen langen Zeitraum die Temperatur messen und an einen zentralen Server schicken kann. Dabei soll die gesamte Lösung die folgenden Eigenschaften haben:
-* Batteriebetrieb über einen möglichst langen Zeitraum
-* Kostengünstig, um auch Gebäude mit sehr vielen Räumen überwachen zu können
+The "LongTermEnvLogger" (Long Term Environment Logger) is a small IoT ("Internet of Things") device that can measure the temperature over a long period of time and send it to a central server. The entire solution should have the following properties
+* Battery operation over as long a period as possible
+* Cost-effective, so that buildings with a large number of rooms can also be monitored
 
-## Aufbau in Phasen
-Solch eine Lösung bietet viele verschiedene Möglichkeiten. Es können neben Temperatur auch z.B. die Luftfeuchtigkeit oder die Luftqualität gemessen werden. Um dem "Feature Creep" hier zu stoppen, wird dieses Projekt in eine Phase I "Minimum" und Phase X "Comfort" eingeteilt.
-Die Phase I beschreibt das Minimum, was eine solche Lösung bieten soll um sie möglichst schnell an den Start zu bekommen.
-Alles, was ein "nice to have" ist, wird in spätere Phasen geschoben. Somit kann die Phase X dann später auch in mehrere Phasen aufgeteilt werden.
+## Phases
+Such a solution offers many different possibilities. In addition to temperature, humidity or air quality can also be measured, for example. To account for the inevitable "feature creep" here, this project is divided into a Phase I "Minimum" and Phase X "Comfort".
+Phase I describes the minimum that such a solution should offer in order to get it up and running as quickly as possible.
+Everything that is a "nice to have" is pushed to later phases. This means that phase X can be split into several phases later on.
 
-## Definition Phase I
-* Es wird die Temperatur gemessen und alle 5 Minuten an einen zentralen Server geschickt.
-* Die restliche Zeit befindet sich der Mikrocontroller im Tiefschlafmodus, um Energie zu sparen.
-* Es gibt einen Tiefentladeschutz auf dem Board, um die Akkus (LiPo) for Schäden zu bewahren.
-* Es wird auf fertige Software gesetzt (iobroker oder NodeRED, MariaDB und Grafana)
-* Zu entscheiden wäre, ob es sinnvoll ist die Batterie-Spannungs-Überwachung auch in diese Phase zu nehmen. Ansonsten stirbt das Gerät irgendwann, ohne, dass es eine Vorwarnung gibt.
+## Definition of phase I
+* The temperature is measured and sent to a central server every 5 minutes.
+* The rest of the time the microcontroller is in deep sleep mode to save energy.
+* There is a deep discharge protection on the board to protect the batteries (LiPo) from damage.
+* Ready-made software is used (iobroker or NodeRED, MariaDB and Grafana)
+* It should be decided whether it makes sense to include battery voltage monitoring in this phase. Otherwise the device will die at some point without warning.
 
-## Definition Phase I+
-Hier gehen alle Ideen rein, die eine erweiterte Funktionalität und Komfort bieten.
-### Verlängerung der Batterielaufzeit
-* Speichern der Daten in RTC Speicher (https://youtu.be/r-hEOL007nw) und nur selten senden
-* Stromversorgung ausschalten und mittels Low-Power-Timer einschalten (https://youtu.be/TSbEN4bdt7I, https://youtu.be/TSbEN4bdt7I and https://www.kevindarrah.com/wiki/index.php?title=File:TrigBoardV7.pdf)
+## Definition of phase I+
+All ideas that offer extended functionality and convenience go in here.
+### Extension of the battery life
+* Save the data in RTC memory (https://youtu.be/r-hEOL007nw) and only send it rarely
+* Switch off the power supply and switch it on using the low-power timer (https://youtu.be/TSbEN4bdt7I, https://youtu.be/TSbEN4bdt7I and https://www.kevindarrah.com/wiki/index.php?title=File:TrigBoardV7.pdf)
 
 ## Software
-* Management Software, die einen Überblick über die LTLs gibt
-** Lfd.Nr | RaumNr. | Letzter Kontakt | Letzte Temperatur | Letzter Akkustand* | SW Version
-* Möglichkeit, die Software der einzelnen Logger OTA upzudaten
-
-
-
-
+* Management software that provides an overview of the LTLs
+** Sequence no. | Room no. | Last contact | Last temperature | Last battery status* | SW version
+* Possibility to update the software of the individual loggers OTA

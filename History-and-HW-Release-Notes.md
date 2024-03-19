@@ -1,3 +1,8 @@
+# Erster Fully Functional Prototyp läuft
+16.03.2024
+
+Der erste Prototyp mit den finalen Widerstandswerten und dem finalen Code läuft seit heute. Mit einem 43k Widerstand wird ein Intervall von 5 Minuten und 3 Sekunden erreicht. Für den Spannungsteiler wird jetzt ein 39k Widerstand eingesetzt. Der gemessene ADC Wert wird in Grafana durch 214 dividiert. Die Genauigkeit ist ausreichend.
+
 # Die ersten Prototypen laufen auf Langzeittest seit 3 Wochen
 13.03.2024
 

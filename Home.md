@@ -1,5 +1,17 @@
 # LongTermEnvLogger
 
+## Project Update - 22nd April 2026
+
+This has become a much larger project than expected ;) The current state is now:
+- it is not feasible to regularly re-charge 70+ sensors in a large building
+- the maximum runtime of an 18650 cell (if you buy a good one) is 3-4 months, with a 5 minute interval for measurements
+- only feasible option is to add a solar cell to each sensor. That requires "Energy Harvesting", which is a whole field of its own!
+- currently a promising test is running the AEM10941 from e-peas, originating out of Belgium
+- I am using a module built by Jasper Sikken (https://blog.tindie.com/2021/05/harvesting-solar-for-lithium-ion-capacitors/)
+- I managed to order 2 boards, since then Tindie is down, for about a week now
+- Jasper has documented this on his Github https://github.com/jrsikken/AEMLION/
+
+
 ## Project Goal
 
 The "LongTermEnvLogger" (Long Term Environment Logger) is a small IoT ("Internet of Things") device that can measure the temperature over a long period of time and send it to a central server. The entire solution should have the following properties
